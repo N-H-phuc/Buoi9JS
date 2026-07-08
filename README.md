@@ -52,3 +52,8 @@ Hàng chục = Math.floor(n / 10)
 Tổng = hàng chục + hàng đơn vị
 Output:
 Tổng 2 ký số
+
+
+git commit -m "minhfi" là của N-H-phuc nha
+
+em đặt nhầm tên ạ
